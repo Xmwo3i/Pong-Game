@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pong Game</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+    <div id="background"></div>
+
+    <!-- Intro Page -->
+    <div id="intro-page">
+        <h1>
+            Welcome to Pong!
+        </h1>
+        <form id="gamemode-options">
+            <p>
+                Who do you wanna play with?
+            </p>
+
+            <label class="gamemode computer">
+                Computer
+            </label>
+
+            <label class="gamemode coop">
+                Coop
+            </label>
+        </form>
+
+        <form id="game-form-computer">
+
+            <label>
+                What is your name?
+            </label>
+            <input type="text" id="player" placeholder="name" required>
+
+            <label for="color1">What's your favourite color?</label>
+            <input type="color" id="color" required>
+
+            <label for="control">Control Type:</label>
+            <select id="control" required>
+                <option value="keyboard">Keyboard</option>
+                <option value="mouse">Mouse</option>
+            </select>
+
+            <label for="difficulty">Difficulty:</label>
+            <select id="difficulty" required>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="professional">Professional</option>
+            </select>
+
+            <button type="submit">Start Game</button>
+        </form>
+
+        <form id="game-form-coop">
+            <label for="player1">Player1 name: </label>
+            <input type="text" id="player1" placeholder="name" required>
+            <label for="player1">player1 favourite color: </label>
+            <input type="color" id="color1" required>
+
+            <label for="player2">player2 name: </label>
+            <input type="text" id="player2" placeholder="name" required>
+            <label for="player2">player1 favourite color: </label>
+            <input type="color" id="color2" required>
+
+            <button type="submit">Start Game</button>
+
+        </form>
+    </div>
+
+
+
+    </form>
+
+    <!-- Game Page -->
+
+    <div id="game-page" class="hidden">
+
+
+
+        <div id="scoreboard">
+            <span id="player1-score">0</span> - <span id="player2-score">0</span>
+        </div>
+        <div class="game-area">
+            <div id="paddle1" class="paddle"></div>
+            <div id="ball" class="ball"></div>
+            <div id="paddle2" class="paddle"></div>
+            <div id="gameover" class="hidden">
+                <p>GAME OVER</p>
+            </div>
+        </div>
+        <button id="help-button">Help</button>
+        <button id="status">Status</button>
+
+        <div id="help-text" class="hidden">
+            <p id="instruction">
+                Use the mouse or keyboard 
+                (`W` and `S` for player1 and `ArrowUp` and `ArrowDown` for player2 to go up and down respectfuly)
+                 to move the paddles.
+            </p>
+            <p> First to 10 points wins!</p>
+        </div>
+        <div id="status-text" class="hidden">
+            <span id="player1-win">0</span> - <span id="player2-win">0</span>
+        </div>
+        <div id="result-message" class="hidden"></div>
+        <button id="play-again-button" class="hidden">Play Again</button>
+    </div>
+
+</body>
+
+</html>
